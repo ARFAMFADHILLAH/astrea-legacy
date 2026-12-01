@@ -37,11 +37,6 @@ export default function Footer({ showMap = false }) {
             <a href={waUrl(pengaturan.wa_admin)} target="_blank" rel="noopener">
               <Ikon jenis="wa" /> WhatsApp
             </a>
-            {pengaturan.facebook && (
-              <a href={pengaturan.facebook} target="_blank" rel="noopener">
-                <Ikon jenis="facebook" /> Facebook
-              </a>
-            )}
             {pengaturan.tiktok && (
               <a href={pengaturan.tiktok} target="_blank" rel="noopener">
                 <Ikon jenis="tiktok" /> TikTok

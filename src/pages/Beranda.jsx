@@ -78,9 +78,10 @@ export default function Beranda() {
           <div className="stat-num">{totalTerjual}</div>
           <div className="stat-label">Sudah Terjual</div>
         </div>
-        <div className="stat-item" style={{ flex: '1 1 100%', textAlign: 'center', fontSize: '0.95rem', color: 'var(--text-muted)' }}>
-          ⚠️ Unit yang sudah dibeli tidak dapat dikembalikan
-        </div>
+      </div>
+
+      <div style={{ background: '#fff3cd', border: '1px solid #ffc107', borderRadius: 8, padding: '12px 16px', marginBottom: 24, textAlign: 'center', color: '#856404', fontWeight: 600 }}>
+        ⚠️ Unit yang sudah dibeli tidak dapat dikembalikan
       </div>
 
       <section id="katalog">
