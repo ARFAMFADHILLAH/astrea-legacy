@@ -6,7 +6,7 @@ import { supabase } from '../../lib/supabase'
 import { formatRupiah, hariIni, tanggalPendek } from '../../lib/format'
 import { usePengeluaranList, useStatistik } from '../../hooks/useAdminData'
 
-const KATEGORI = ['Sparepart', 'Operasional', 'Rutin', 'Lain-lain']
+const KATEGORI = ['Sparepart', 'Operasional', 'Rutin', 'Unit', 'Lain-lain']
 
 const FORM_AWAL = {
   keterangan: '',
@@ -19,6 +19,7 @@ function kelasBadgeKategori(kategori) {
   if (kategori === 'Sparepart') return 'badge badge-sparepart'
   if (kategori === 'Operasional') return 'badge badge-operasional'
   if (kategori === 'Rutin') return 'badge badge-rutin'
+  if (kategori === 'Unit') return 'badge badge-ready'
   return 'badge badge-lain'
 }
 

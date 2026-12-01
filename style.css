@@ -1429,7 +1429,7 @@ footer a:hover { color: #10b981; }
 .admin-page .th-harga { width: 150px; }
 .admin-page .th-status { width: 110px; }
 .admin-page .th-aksi { width: 150px; text-align: center; }
-.admin-page .td-aksi { text-align: center; }
+.admin-page .td-aksi { text-align: center; display: flex; gap: 8px; align-items: center; justify-content: center; }
 .admin-page .td-bold { font-weight: 600; }
 .admin-page .td-harga { color: #10b981; font-weight: 700; }
 .admin-page .td-harga-red { color: #ef4444; font-weight: 700; }
