@@ -50,7 +50,7 @@ export default function AdminDashboard() {
     <>
       {flash ? <div className="alert-success">{flash}</div> : null}
 
-      {/* StatCards dihapus atas permintaan user */}
+      {menu === 'pengeluaran' ? <StatCards statistik={statistik} /> : null}
 
       <Tab />
     </>
