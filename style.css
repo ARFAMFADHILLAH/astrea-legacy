@@ -532,13 +532,13 @@ footer a:hover { color: #10b981; }
     position: fixed;
     bottom: 24px;
     right: 24px;
-    width: 68px;
-    height: 68px;
+    width: 82px;
+    height: 82px;
     border-radius: 50%;
     display: flex;
     align-items: center;
     justify-content: center;
-    box-shadow: 0 4px 20px rgba(16,185,129,0.5);
+    box-shadow: 0 6px 24px rgba(16,185,129,0.55);
     border: none;
     cursor: pointer;
     transition: transform 0.2s;
