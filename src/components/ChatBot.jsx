@@ -144,9 +144,7 @@ export default function ChatBot() {
         onClick={() => (terbuka ? setTerbuka(false) : bukaPanel())}
       >
         {!sudahDibuka && <span className="chat-dot">1</span>}
-        <svg viewBox="0 0 24 24" aria-hidden="true">
-          <path d="M12 2C6.477 2 2 5.99 2 10.9c0 2.59 1.25 4.92 3.27 6.56-.11.96-.5 2.6-1.39 4.06a.5.5 0 0 0 .58.74c1.94-.62 3.55-1.6 4.45-2.23.95.22 1.96.33 3.09.33 5.523 0 10-3.99 10-8.9C22 5.99 17.523 2 12 2z" />
-        </svg>
+        <img src="/logo_wa.png" alt="WhatsApp" style={{ width: 48, height: 48, borderRadius: '50%' }} />
       </button>
 
       <div className={`chat-panel${terbuka ? ' open' : ''}`}>
@@ -207,9 +205,7 @@ export default function ChatBot() {
             aria-label="Kirim ke WhatsApp"
             onClick={kirim}
           >
-            <svg viewBox="0 0 24 24" aria-hidden="true">
-              <path d="M2 21l21-9L2 3v7l15 2-15 2z" />
-            </svg>
+            <img src="/logo_wa.png" alt="WhatsApp" style={{ width: 24, height: 24, borderRadius: '4px' }} />
           </button>
         </div>
       </div>

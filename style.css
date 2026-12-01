@@ -532,8 +532,6 @@ footer a:hover { color: #10b981; }
     position: fixed;
     bottom: 24px;
     right: 24px;
-    background: #10b981;
-    color: white;
     width: 58px;
     height: 58px;
     border-radius: 50%;
@@ -545,8 +543,11 @@ footer a:hover { color: #10b981; }
     cursor: pointer;
     transition: transform 0.2s;
     z-index: 999;
+    overflow: hidden;
+    background: transparent;
+    padding: 0;
 }
-.chat-float svg { width: 28px; height: 28px; fill: white; }
+.chat-float img { width: 100%; height: 100%; object-fit: cover; border-radius: 50%; }
 .chat-float:hover { transform: scale(1.1); }
 .chat-dot {
     position: absolute;
@@ -683,16 +684,16 @@ footer a:hover { color: #10b981; }
     width: 36px;
     height: 36px;
     border-radius: 50%;
-    background: #0f172a;
+    background: transparent;
     border: none;
-    color: white;
     display: flex;
     align-items: center;
     justify-content: center;
     cursor: pointer;
     flex-shrink: 0;
+    padding: 0;
 }
-.chat-send svg { width: 16px; height: 16px; fill: white; }
+.chat-send img { width: 28px; height: 28px; object-fit: contain; }
 
 @media (max-width: 420px) {
     .chat-panel { width: calc(100vw - 32px); right: 16px; }
