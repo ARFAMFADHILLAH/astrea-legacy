@@ -1554,11 +1554,13 @@ footer a:hover { color: #10b981; }
 .ico-wa { color: #25d366; }
 .ico-tt { color: #ffffff; }
 .ico-fb { color: #1877f2; }
-.btn-wa-header { display: inline-flex; align-items: center; gap: 7px; }
+.btn-wa-header { display: inline-flex; align-items: center; gap: 8px; }
 .btn-wa-header .ico-wa { color: #ffffff; }
+.btn-wa-header .ico { width: 24px; height: 24px; }
 .btn-wa .ico-wa, .btn-wa .ico { color: #ffffff; }
 .btn-wa { display: inline-flex; align-items: center; justify-content: center; gap: 8px; }
-.footer-links a { display: inline-flex; align-items: center; gap: 9px; }
+.footer-links a { display: inline-flex; align-items: center; gap: 10px; }
+.footer-links .ico { width: 24px; height: 24px; }
 
 /* Kartu katalog: semua foto seragam 4:3 (nggak lagi panjang-pendek tergantung foto) */
 .img-wrapper img { aspect-ratio: 4 / 3; height: auto; object-fit: cover; background: #e2e8f0; }
