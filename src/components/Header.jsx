@@ -43,7 +43,7 @@ export default function Header() {
           target="_blank"
           rel="noopener"
         >
-          <img src="/logo_wa.png" alt="WhatsApp" style={{ width: 24, height: 24, marginRight: 8, verticalAlign: 'middle' }} /> Hubungi Kami
+          <img src="/logo_wa.png" alt="WhatsApp" style={{ width: 28, height: 28, marginRight: 8, verticalAlign: 'middle' }} /> Hubungi Kami
         </a>
       </nav>
 
