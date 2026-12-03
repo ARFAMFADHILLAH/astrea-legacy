@@ -110,9 +110,12 @@ export default function AdminLayout() {
   return (
     <>
       <div id="sidebar-admin" className={sidebarBuka ? 'sidebar sidebar-open' : 'sidebar'}>
-        <div className="sidebar-brand">
-          <div className="brand-name">🏍️ ASTREA LEGACY</div>
-          <div className="brand-sub">Admin Dashboard</div>
+        <div className="sidebar-brand" style={{ display: 'flex', alignItems: 'center', gap: '12px', padding: '16px 20px' }}>
+          <img src="/galinastreagarage.png" alt="Logo" style={{ height: '36px', width: 'auto', objectFit: 'contain' }} />
+          <div>
+            <div className="brand-name" style={{ fontSize: '15px', fontWeight: '800' }}>GALIN ASTREA</div>
+            <div className="brand-sub" style={{ fontSize: '11px', color: '#64748b' }}>Admin Dashboard</div>
+          </div>
         </div>
         <div className="sidebar-nav">
           <div className="nav-label">Menu Utama</div>

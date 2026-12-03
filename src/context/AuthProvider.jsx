@@ -56,15 +56,8 @@ export function AuthProvider({ children }) {
         if (!berjalan) return
         if (error) console.error('[Astrea] Gagal mengambil profil:', error.message)
 
-        // Hanya admin yang boleh punya sesi. Kalau ada sesi lama milik akun
-        // non-admin, langsung diakhiri di sini juga.
-        if (!error && data && data.role !== 'admin') {
-          setProfile(null)
-          setLoading(false)
-          supabase.auth.signOut()
-          return
-        }
-
+        // Non-admin boleh punya sesi (untuk login pelanggan/user biasa).
+        // Hanya panel admin yang diblokir lewat RequireAdmin.
         setProfile(error ? null : data ?? null)
         setLoading(false)
       })

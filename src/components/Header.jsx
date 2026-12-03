@@ -2,10 +2,12 @@ import { Link, useLocation } from 'react-router-dom'
 import { useEffect, useState } from 'react'
 import Ikon from './Ikon'
 import { usePengaturan } from '../hooks/usePengaturan'
+import { useAuth } from '../hooks/useAuth'
 import { waUrl } from '../lib/wa'
 
 export default function Header() {
   const { pengaturan } = usePengaturan()
+  const { user, loading, signOut, isAdmin } = useAuth()
   const [terbuka, setTerbuka] = useState(false)
   const [logoGagal, setLogoGagal] = useState(false)
   const location = useLocation()
@@ -13,6 +15,10 @@ export default function Header() {
   useEffect(() => {
     setTerbuka(false)
   }, [location.pathname, location.hash])
+
+  async function handleLogout() {
+    await signOut()
+  }
 
   return (
     <header>
@@ -45,6 +51,14 @@ export default function Header() {
         >
           <img src="/logo_wa.png" alt="WhatsApp" style={{ width: 28, height: 28, marginRight: 8, verticalAlign: 'middle' }} /> Hubungi Kami
         </a>
+        {!loading && user ? (
+          <div style={{ display: 'flex', alignItems: 'center', gap: '12px' }}>
+            <span style={{ fontSize: '14px', fontWeight: '500' }}>{user.user_metadata?.username || user.email?.split('@')[0]}</span>
+            <button type="button" className="btn-logout-header" onClick={handleLogout}>Logout</button>
+          </div>
+        ) : (
+          <Link to="/login" className="btn-login-header">Login</Link>
+        )}
       </nav>
 
       <button

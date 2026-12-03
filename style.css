@@ -72,6 +72,32 @@ nav a:hover { color: #10b981; }
     gap: 5px;
 }
 .btn-wa-header:hover { background: #059669; color: white !important; }
+.btn-login-header {
+    background: #10b981;
+    color: white !important;
+    padding: 9px 18px;
+    border-radius: 8px;
+    font-size: 13px !important;
+    font-weight: 600 !important;
+    white-space: nowrap;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    text-decoration: none;
+}
+.btn-login-header:hover { background: #059669; color: white !important; }
+.btn-logout-header {
+    background: #ef4444;
+    color: white !important;
+    padding: 9px 18px;
+    border-radius: 8px;
+    font-size: 13px !important;
+    font-weight: 600 !important;
+    white-space: nowrap;
+    border: none;
+    cursor: pointer;
+}
+.btn-logout-header:hover { background: #dc2626; color: white !important; }
 .nav-toggle {
     display: none;
     background: none;
@@ -716,6 +742,18 @@ footer a:hover { color: #10b981; }
     .section-header { padding: 40px 5% 20px; flex-direction: column; gap: 12px; align-items: flex-start; }
     .grid-produk { padding: 0 5% 60px; }
     .footer-top { gap: 28px; }
+    nav .btn-login-header,
+    nav .btn-logout-header,
+    nav .btn-wa-header {
+        width: 100%;
+        justify-content: center;
+    }
+    nav > div:last-child {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+    }
 }
 
 /* ==========================================================

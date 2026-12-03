@@ -8,6 +8,7 @@ import JualMotor from './pages/JualMotor'
 import PengajuanDetail from './pages/PengajuanDetail'
 import NotFound from './pages/NotFound'
 import LoginAdmin from './pages/LoginAdmin'
+import LoginPelanggan from './pages/LoginPelanggan'
 import AdminDashboard from './pages/admin/AdminDashboard'
 import ProdukBaru from './pages/admin/ProdukBaru'
 import ProdukEdit from './pages/admin/ProdukEdit'
@@ -56,6 +57,7 @@ function AplikasiToko() {
         <Route index element={<Beranda />} />
         <Route path="motor/:id" element={<DetailMotor />} />
         <Route path="jual" element={<JualMotor />} />
+        <Route path="login" element={<LoginPelanggan />} />
         <Route path="*" element={<NotFound />} />
       </Route>
 
