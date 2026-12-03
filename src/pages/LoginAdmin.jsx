@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { supabase } from '../lib/supabase'
+import Ikon from '../components/Ikon'
 
 // Situs admin punya origin sendiri, jadi login tampil sebagai halaman penuh.
 // Tidak ada tombol login di situs toko dan tidak ada tautan tersembunyi:
@@ -82,11 +83,11 @@ export default function LoginAdmin() {
   return (
     <div className="login-page">
       <div className="login-card">
-        <div className="login-brand">🏍️ ASTREA LEGACY</div>
-        <div className="form-title">Login Admin 🔒</div>
+        <div className="login-brand"><Ikon jenis="motor" className="login-brand-icon" /> ASTREA LEGACY</div>
+        <div className="form-title">Login Admin <Ikon jenis="keluar" className="form-title-icon" /></div>
         <div className="form-sub">Khusus admin toko. Pengunjung tidak perlu akun.</div>
 
-        {error ? <div className="login-modal-error">❌ {error}</div> : null}
+        {error ? <div className="login-modal-error"><Ikon jenis="keluar" className="error-icon" /> {error}</div> : null}
 
         <form onSubmit={masuk}>
           <div className="input-group">

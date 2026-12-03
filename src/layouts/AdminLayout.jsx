@@ -8,6 +8,7 @@ import { fotoUrl } from '../lib/foto'
 import { MENU_ADMIN, URUTAN_MENU_ADMIN } from '../lib/adminMenu'
 import { URL_PUBLIK } from '../lib/mode'
 import PengajuanRealtime from '../components/PengajuanRealtime'
+import Ikon from '../components/Ikon'
 
 function kelasNav(aktif) {
   return aktif ? 'nav-item active' : 'nav-item'
@@ -120,42 +121,42 @@ export default function AdminLayout() {
         <div className="sidebar-nav">
           <div className="nav-label">Menu Utama</div>
           <Link to="/admin?menu=produk" className={kelasNav(produkAktif)}>
-            <span className="nav-icon">🏍️</span> Kelola Produk
+            <Ikon jenis="motor" className="nav-icon" /> Kelola Produk
           </Link>
           <Link to="/admin?menu=stok" className={kelasNav(menuAktif === 'stok')}>
-            <span className="nav-icon">📦</span> Stok Astrea
+            <Ikon jenis="stok" className="nav-icon" /> Stok Astrea
           </Link>
           <Link to="/admin?menu=data-user" className={kelasNav(menuAktif === 'data-user')}>
-            <span className="nav-icon">🧾</span> Data User
+            <Ikon jenis="data-user" className="nav-icon" /> Data User
           </Link>
           <Link to="/admin?menu=pengeluaran" className={kelasNav(menuAktif === 'pengeluaran')}>
-            <span className="nav-icon">💸</span> Pengeluaran
+            <Ikon jenis="pengeluaran" className="nav-icon" /> Pengeluaran
           </Link>
           <Link to="/admin?menu=banner" className={kelasNav(menuAktif === 'banner')}>
-            <span className="nav-icon">🖼️</span> Ganti Banner
+            <Ikon jenis="banner" className="nav-icon" /> Ganti Banner
           </Link>
           <Link to="/admin?menu=pengajuan" className={kelasNav(menuAktif === 'pengajuan')}>
-            <span className="nav-icon">📋</span> Pengajuan Jual
+            <Ikon jenis="pengajuan" className="nav-icon" /> Pengajuan Jual
             {pengajuanPending > 0 && <span className="nav-pending-badge">{pengajuanPending}</span>}
           </Link>
 
           <div className="nav-label nav-label-section">Lainnya</div>
           <Link to="/admin?menu=profil" className={kelasNav(menuAktif === 'profil')}>
-            <span className="nav-icon">👤</span> Profil Saya
+            <Ikon jenis="profil" className="nav-icon" /> Profil Saya
           </Link>
           <NavLink to="/admin/user" className={kelasNav(location.pathname === '/admin/user')}>
-            <span className="nav-icon">👥</span> Kelola User
+            <Ikon jenis="kelola-user" className="nav-icon" /> Kelola User
           </NavLink>
           <NavLink to="/admin/laporan" className={kelasNav(location.pathname === '/admin/laporan')}>
-            <span className="nav-icon">📊</span> Laporan Kas &amp; Stok
+            <Ikon jenis="laporan" className="nav-icon" /> Laporan Kas &amp; Stok
           </NavLink>
           <a href={URL_PUBLIK || '/'} className="nav-item" target="_blank" rel="noopener">
-            <span className="nav-icon">🌐</span> Lihat Toko
+            <Ikon jenis="toko" className="nav-icon" /> Lihat Toko
           </a>
         </div>
         <div className="sidebar-footer">
           <button type="button" className="btn-logout" onClick={keluar}>
-            <span>🚪</span> Keluar
+            <Ikon jenis="keluar" className="nav-icon" /> Keluar
           </button>
         </div>
       </div>
@@ -180,7 +181,7 @@ export default function AdminLayout() {
               aria-controls="sidebar-admin"
               onClick={() => setSidebarBuka((buka) => !buka)}
             >
-              <span aria-hidden="true">☰</span>
+              <Ikon jenis="menu" className="nav-icon" />
             </button>
             <div className="topbar-judul">
               <div className="page-title">{judul}</div>

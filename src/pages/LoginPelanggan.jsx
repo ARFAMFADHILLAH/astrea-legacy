@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { useNavigate, Link, useSearchParams } from 'react-router-dom'
 import { supabase } from '../lib/supabase'
+import Ikon from '../components/Ikon'
 
 export default function LoginPelanggan() {
   const navigate = useNavigate()
@@ -86,11 +87,11 @@ export default function LoginPelanggan() {
   return (
     <div className="login-page">
       <div className="login-card">
-        <div className="login-brand">🏍️ ASTREA LEGACY</div>
+        <div className="login-brand"><Ikon jenis="motor" className="login-brand-icon" /> ASTREA LEGACY</div>
         <div className="form-title">{mode === 'login' ? 'Masuk Akun' : 'Daftar Akun Baru'}</div>
         <div className="form-sub">{mode === 'login' ? 'Silakan login untuk melanjutkan' : 'Buat akun untuk akses fitur lengkap'}</div>
 
-        {error ? <div className="login-modal-error">❌ {error}</div> : null}
+        {error ? <div className="login-modal-error"><Ikon jenis="keluar" className="error-icon" /> {error}</div> : null}
 
         <form onSubmit={submit}>
           <div className="input-group">
