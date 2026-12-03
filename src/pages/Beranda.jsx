@@ -5,6 +5,7 @@ import { useProdukKatalog } from '../hooks/useProduk'
 import { useDocumentTitle } from '../hooks/useDocumentTitle'
 import { FOTO_FALLBACK, fotoUrl } from '../lib/foto'
 import { waUrl } from '../lib/wa'
+import Ikon from '../components/Ikon'
 
 export default function Beranda() {
   useDocumentTitle('Astrea Legacy - Motor Klasik Terbaik')
@@ -32,7 +33,7 @@ export default function Beranda() {
         />
         <div className="hero-overlay" />
         <div className="hero-content">
-          <div className="hero-badge">🏆 MOTOR KLASIK RESTORASI TERBAIK</div>
+          <div className="hero-badge"><Ikon jenis="motor" style={{ fontSize: '1em', marginRight: '6px' }} /> MOTOR KLASIK RESTORASI TERBAIK</div>
           <h1>
             Bawa Pulang
             <br />
@@ -80,9 +81,9 @@ export default function Beranda() {
         </div>
       </div>
 
-      <div style={{ background: '#fff3cd', border: '1px solid #ffc107', borderRadius: 8, padding: '12px 16px', marginBottom: 24, textAlign: 'center', color: '#856404', fontWeight: 600 }}>
-        ⚠️ Unit yang sudah dibeli tidak dapat dikembalikan
-      </div>
+      <div style={{ background: '#fff3cd', border: '1px solid #ffc107', borderRadius: 8, padding: '12px 16px', marginBottom: 24, textAlign: 'center', color: '#856404', fontWeight: 600, display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '8px' }}>
+          <Ikon jenis="error" style={{ fontSize: '1.2em' }} /> Unit yang sudah dibeli tidak dapat dikembalikan
+        </div>
 
       <section id="katalog">
         <div className="section-header">
@@ -97,7 +98,7 @@ export default function Beranda() {
             unitReady.map((item) => <ProdukCard key={item.id} produk={item} />)
           ) : (
             <div className="empty">
-              <div style={{ fontSize: 48, marginBottom: 12 }}>🏍️</div>
+              <Ikon jenis="motor" style={{ fontSize: '48px', color: '#cbd5e1', marginBottom: '12px' }} />
               <p>Mohon maaf stok belum tersedia.</p>
             </div>
           )}
@@ -110,7 +111,7 @@ export default function Beranda() {
           <div className="tentang-img-caption">Pemilik Astrea Legacy</div>
         </div>
         <div className="tentang-content">
-          <div className="badge-pill">🔥 TENTANG KAMI</div>
+          <div className="badge-pill"><Ikon jenis="motor" style={{ fontSize: '1em', marginRight: '6px' }} /> TENTANG KAMI</div>
           <h2>
             Dibalik Astrea
             <br />
@@ -131,18 +132,18 @@ export default function Beranda() {
             langsung — kami kasih harga terbaik dan proses yang cepat!
           </p>
           <div className="tentang-badges">
-            <span className="info-badge">✅ Restorasi Sendiri</span>
-            <span className="info-badge">📄 Surat Lengkap</span>
-            <span className="info-badge">🔧 Mekanik Berpengalaman</span>
-            <span className="info-badge">🤝 Jual Beli Terpercaya</span>
-            <span className="info-badge">📍 Kelapa Gading, Jakut</span>
+            <span className="info-badge"><Ikon jenis="motor" style={{ fontSize: '0.9em', marginRight: '6px' }} /> Restorasi Sendiri</span>
+            <span className="info-badge"><Ikon jenis="data-user" style={{ fontSize: '0.9em', marginRight: '6px' }} /> Surat Lengkap</span>
+            <span className="info-badge"><Ikon jenis="pengeluaran" style={{ fontSize: '0.9em', marginRight: '6px' }} /> Mekanik Berpengalaman</span>
+            <span className="info-badge"><Ikon jenis="kelola-user" style={{ fontSize: '0.9em', marginRight: '6px' }} /> Jual Beli Terpercaya</span>
+            <span className="info-badge"><Ikon jenis="toko" style={{ fontSize: '0.9em', marginRight: '6px' }} /> Kelapa Gading, Jakut</span>
           </div>
         </div>
       </section>
 
       <section id="jual" className="jual-section">
         <div className="jual-content">
-          <div className="badge-pill">💰 JUAL MOTOR KE KAMI</div>
+          <div className="badge-pill"><Ikon jenis="pengeluaran" style={{ fontSize: '1em', marginRight: '6px' }} /> JUAL MOTOR KE KAMI</div>
           <h2>
             Punya Motor Astrea
             <br />
@@ -188,7 +189,7 @@ export default function Beranda() {
               target="_blank"
               rel="noopener"
             >
-              💬 Jual Motor Sekarang
+              <Ikon jenis="wa" style={{ fontSize: '1em', marginRight: '6px' }} /> Jual Motor Sekarang
             </a>
             <a
               href="#katalog"
@@ -204,17 +205,17 @@ export default function Beranda() {
         </div>
 
         <div className="jual-box">
-          <div className="jual-box-title">🏆 Kenapa Jual ke Astrea Legacy?</div>
+          <div className="jual-box-title"><Ikon jenis="motor" style={{ fontSize: '1.1em', marginRight: '8px' }} /> Kenapa Jual ke Astrea Legacy?</div>
           <ul className="jual-box-list">
-            <li>✅ Harga penawaran fair, transparan, no PHP</li>
-            <li>✅ Bayar tunai langsung saat deal</li>
-            <li>✅ Proses cepat, bisa deal hari itu juga</li>
-            <li>✅ Kami aktif cari unit, prioritas unit terawat</li>
-            <li>✅ Sudah berpengalaman restorasi motor klasik</li>
-            <li>✅ Unit tidak laku di tempat lain? Coba ke kami</li>
+            <li><Ikon jenis="motor" style={{ fontSize: '0.9em', marginRight: '6px', color: '#10b981' }} /> Harga penawaran fair, transparan, no PHP</li>
+            <li><Ikon jenis="motor" style={{ fontSize: '0.9em', marginRight: '6px', color: '#10b981' }} /> Bayar tunai langsung saat deal</li>
+            <li><Ikon jenis="motor" style={{ fontSize: '0.9em', marginRight: '6px', color: '#10b981' }} /> Proses cepat, bisa deal hari itu juga</li>
+            <li><Ikon jenis="motor" style={{ fontSize: '0.9em', marginRight: '6px', color: '#10b981' }} /> Kami aktif cari unit, prioritas unit terawat</li>
+            <li><Ikon jenis="motor" style={{ fontSize: '0.9em', marginRight: '6px', color: '#10b981' }} /> Sudah berpengalaman restorasi motor klasik</li>
+            <li><Ikon jenis="motor" style={{ fontSize: '0.9em', marginRight: '6px', color: '#10b981' }} /> Unit tidak laku di tempat lain? Coba ke kami</li>
           </ul>
           <div className="jual-tips">
-            💡 <strong>Tips:</strong> Semakin lengkap surat-surat dan semakin terawat kondisi mesin,
+            <Ikon jenis="pengeluaran" style={{ fontSize: '1em', marginRight: '6px' }} /> <strong>Tips:</strong> Semakin lengkap surat-surat dan semakin terawat kondisi mesin,
             makin tinggi harga yang kami tawarkan!
           </div>
         </div>

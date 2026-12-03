@@ -47,7 +47,7 @@ export default function DetailMotor() {
   // Foto bareng pembeli tampil pertama untuk unit Terjual — sama seperti detail.php.
   const fotoPembeli = terjual ? String(produk.foto_pembeli ?? '').trim() : ''
   if (fotoPembeli) {
-    galeri.push({ src: fotoUrl(fotoPembeli, FOTO_FALLBACK), label: '📸 Bersama pembeli' })
+    galeri.push({ src: fotoUrl(fotoPembeli, FOTO_FALLBACK), label: 'Bersama pembeli' })
   }
 
   const daftarFoto = Array.isArray(produk.foto) ? produk.foto : []
