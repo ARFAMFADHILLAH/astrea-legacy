@@ -14,6 +14,7 @@
     "import:lama": "node scripts/import-legacy.mjs"
   },
   "dependencies": {
+    "@fortawesome/fontawesome-free": "^7.3.1",
     "@supabase/supabase-js": "^2.119.0",
     "@tanstack/react-query": "^5.107.1",
     "react": "^19.3.1",

@@ -873,27 +873,24 @@ a.logo {
 }
 
 .login-brand-icon {
-  width: 32px;
-  height: 32px;
+  font-size: 1.8em;
   vertical-align: middle;
   margin-right: 10px;
-  fill: #10b981;
+  color: #10b981;
 }
 
 .form-title-icon {
-  width: 20px;
-  height: 20px;
+  font-size: 1em;
   vertical-align: middle;
   margin-left: 8px;
-  fill: #94a3b8;
+  color: #94a3b8;
 }
 
 .error-icon {
-  width: 18px;
-  height: 18px;
+  font-size: 1em;
   vertical-align: middle;
   flex-shrink: 0;
-  fill: #ef4444;
+  color: #ef4444;
 }
 
 @media (max-width: 640px) {

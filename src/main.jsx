@@ -6,6 +6,7 @@ import App from './App'
 import { AuthProvider } from './context/AuthProvider'
 import '../style.css'
 import './styles/app.css'
+import '@fortawesome/fontawesome-free/css/all.min.css'
 
 const queryClient = new QueryClient({
   defaultOptions: {
