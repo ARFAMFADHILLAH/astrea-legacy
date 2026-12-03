@@ -1,4 +1,5 @@
 import { formatRupiah } from '../lib/format'
+import Ikon from './Ikon'
 
 export default function StatCards({ statistik }) {
   const data = statistik ?? {}
@@ -7,7 +8,7 @@ export default function StatCards({ statistik }) {
     <div className="stat-grid">
       <div className="stat-card">
         <div className="stat-card-top">
-          <div className="stat-icon green">📦</div>
+          <div className="stat-icon green"><Ikon jenis="stok" /></div>
         </div>
         <div className="stat-num">{data.totalUnit ?? 0}</div>
         <div className="stat-label">Total Unit</div>
@@ -15,7 +16,7 @@ export default function StatCards({ statistik }) {
 
       <div className="stat-card">
         <div className="stat-card-top">
-          <div className="stat-icon blue">✅</div>
+          <div className="stat-icon blue"><Ikon jenis="motor" /></div>
         </div>
         <div className="stat-num">{data.totalReady ?? 0}</div>
         <div className="stat-label">Stok Ready</div>
@@ -23,7 +24,7 @@ export default function StatCards({ statistik }) {
 
       <div className="stat-card">
         <div className="stat-card-top">
-          <div className="stat-icon red">🏷️</div>
+          <div className="stat-icon red"><Ikon jenis="pengeluaran" /></div>
         </div>
         <div className="stat-num">{data.totalTerjual ?? 0}</div>
         <div className="stat-label">Terjual</div>
@@ -31,7 +32,7 @@ export default function StatCards({ statistik }) {
 
       <div className="stat-card">
         <div className="stat-card-top">
-          <div className="stat-icon teal">💰</div>
+          <div className="stat-icon teal"><Ikon jenis="laporan" /></div>
         </div>
         <div className="stat-num stat-num-teal stat-num-money">
           {formatRupiah(data.totalPendapatan)}
@@ -41,7 +42,7 @@ export default function StatCards({ statistik }) {
 
       <div className="stat-card">
         <div className="stat-card-top">
-          <div className="stat-icon yellow">💸</div>
+          <div className="stat-icon yellow"><Ikon jenis="pengeluaran" /></div>
         </div>
         <div className="stat-num stat-num-plain stat-num-money">
           {formatRupiah(data.totalPengeluaran)}
@@ -51,7 +52,7 @@ export default function StatCards({ statistik }) {
 
       <div className="stat-card">
         <div className="stat-card-top">
-          <div className="stat-icon indigo">📊</div>
+          <div className="stat-icon indigo"><Ikon jenis="laporan" /></div>
         </div>
         <div
           className={`stat-num stat-num-money ${

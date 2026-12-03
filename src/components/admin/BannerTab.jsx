@@ -4,6 +4,7 @@ import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query'
 import { supabase } from '../../lib/supabase'
 import { FOTO_FALLBACK, fotoUrl } from '../../lib/foto'
 import { ekstensiDari, hapusFotoStorage, unggahFoto } from '../../lib/upload'
+import Ikon from '../Ikon'
 
 const BANNER_DEFAULT = 'astrea.jpeg'
 
@@ -71,7 +72,7 @@ export default function BannerTab() {
     <div className="panel">
       <div className="panel-head">
         <div>
-          <h2>🖼️ Ganti Foto Banner</h2>
+          <h2><Ikon jenis="banner" style={{ fontSize: '1.1em', marginRight: '8px' }} /> Ganti Foto Banner</h2>
           <p>Foto ini tampil sebagai background utama di halaman beranda</p>
         </div>
       </div>
