@@ -21,7 +21,7 @@ export default function Header() {
           {logoGagal ? (
             '🏍️'
           ) : (
-            <img src="/uploads/logo.png" alt="Logo" onError={() => setLogoGagal(true)} />
+            <img src="/galinastreagarage.png" alt="Logo" onError={() => setLogoGagal(true)} />
           )}
         </div>
         <div>
