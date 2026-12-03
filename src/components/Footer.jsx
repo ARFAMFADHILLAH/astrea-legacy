@@ -17,7 +17,7 @@ export default function Footer({ showMap = false }) {
     <footer>
       <div className="footer-top">
         <div className="footer-col footer-brand">
-          <div className="logo-footer">ASTREA KUYYY</div>
+          <div className="logo-footer">GALIN ASTREA GARAGE</div>
           <p className="footer-desc">
             Motor klasik Honda Astrea hasil restorasi penuh — mesin prima, surat lengkap, siap pakai
             jangka panjang.
