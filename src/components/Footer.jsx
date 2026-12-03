@@ -67,7 +67,7 @@ export default function Footer({ showMap = false }) {
       )}
 
       <div className="footer-bottom">
-        <div>© {new Date().getFullYear()} Astrea kuyyy. Seluruh hak cipta dilindungi.</div>
+        <div>© {new Date().getFullYear()} Galin Astrea Garage. Seluruh hak cipta dilindungi.</div>
         <div className="footer-bottom-right">
           <span>Motor Klasik Restorasi Berkualitas</span>
         </div>
